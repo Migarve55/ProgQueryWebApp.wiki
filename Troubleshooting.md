@@ -38,4 +38,4 @@ If the creator of a query deletes a query, the description of that query is no l
 This happens with the java compilation option, mainly because of the classpath.
 Try using the maven option.
 
-Also, try checking the return expresion.
+Also, try checking the return expression.
