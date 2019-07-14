@@ -33,7 +33,9 @@ I highly recommend the second option, it works most times, whereas the java one 
 
 If the creator of a query deletes a query, the description of that query is no longer available.
 
-## My line and column field only show minus one
+## My line and column field do not appear
 
 This happens with the java compilation option, mainly because of the classpath.
 Try using the maven option.
+
+Also, try checking the return expresion.
