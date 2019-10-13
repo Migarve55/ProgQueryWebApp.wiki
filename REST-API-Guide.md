@@ -15,8 +15,8 @@ All your queries should have that header.
 
 * `GET /api/query`: lists all your queries
 * `GET /api/query/{id}`: get a spefific query
-* `POST /api/query`: add a query
-* `PUT /api/query`: modify a query
+* `POST /api/query`: add a query, returns the new added query
+* `PUT /api/query`: modify a query, returns the updated query
 * `DELETE /api/query/{id}`: delete a query
 
 # Program interface
