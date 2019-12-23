@@ -4,7 +4,9 @@ Follow these steps to analyze Java projects:
 
 The file analyzer option is not currently working correctly.
 
-## 2. Choose what queries to use:
+## 2. (Optional) Choose what queries to use:
+
+If you do not choose any queries, the program will be uploaded but no report will be generated.
 
 Tip:
 
