@@ -14,12 +14,19 @@ The information a query returns changes how it is represented in the report.
 
 There are three ways to represent the error:
 
-- Global error: the problem scope is the whole project. Just return a msg.
-- File error: the problem is located in one file: return the file and a msg.
-- Returning the file, line, and column. This works for errors that can appear multiple times in a single file.
+- Custom message: you decide what to return. Just return a msg.
+- File error: the problem is located in one file: return just the file.
+- Normal error: return the file, line, and column. This works for errors that can appear multiple times in a single file.
+
+Note: if the msg is present in the return, it will ignore the other fields.
 
 Some examples for the return statements:
 
-> RETURN 'Global error' as msg
+Will formated as "{msg}"
+> RETURN 'Custom message' as msg
+
+Will formated as "{file}"
 > RETURN enclosingCU.fileName as file, 'File level error' as msg
+
+Will formated as "{file} ({line},{column})"
 > RETURN method.lineNumber as line, method.column as column, enclosingCU.fileName as file
