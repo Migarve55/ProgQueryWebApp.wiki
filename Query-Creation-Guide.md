@@ -12,13 +12,14 @@ Currently, there is no way to remove read access to a query once conceded to a u
 
 The information a query returns changes how it is represented in the report.
 
-There are two ways to represent the error:
+There are three ways to represent the error:
 
+- Global error: the problem scope is the whole project. Just return a msg.
+- File error: the problem is located in one file: return the file and a msg.
 - Returning the file, line, and column. This works for errors that can appear multiple times in a single file.
-- Custom error message. This is useful when the error scope is for an entire file or for the whole project.
 
 Some examples for the return statements:
 
+> RETURN 'Global error' as msg
+> RETURN enclosingCU.fileName as file, 'File level error' as msg
 > RETURN method.lineNumber as line, method.column as column, enclosingCU.fileName as file
-> RETURN 'Error at ' + enclosingCU.fileName as msg
-
