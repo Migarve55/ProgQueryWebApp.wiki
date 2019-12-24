@@ -14,7 +14,7 @@ All your queries should have that header.
 # Query interface
 
 * `GET /api/query`: lists all public queries
-* `GET /api/query?userId={userId}`: list all queries of the user that you can see
+* `GET /api/query?userId={userId}`: list all queries of the user that you can see.
 * `GET /api/query/{id}`: get a spefific query
 
 Note: if you are able to see a query, this does not mean that you can edit it.
