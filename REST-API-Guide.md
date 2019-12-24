@@ -23,7 +23,28 @@ You can see a query if either you are the owner, it is public, or it is private 
 creator has shared it with you.
 
 * `POST /api/query`: add a query, returns the new added query
+
+```
+{
+    name: "name",
+    description: "description",
+    query: "query",
+    isPublic : true,
+    shared: ["user1@email.com", "user2@email.com"]
+}
+```
+
 * `PUT /api/query`: modify a query, returns the updated query
+
+```
+{
+    description: "description",
+    query: "query",
+    isPublic : true,
+    shared: ["user1@email.com", "user2@email.com"]
+}
+```
+
 * `DELETE /api/query/{id}`: delete a query
 
 # Program interface
@@ -31,6 +52,15 @@ creator has shared it with you.
 * `GET /api/program`: lists all your programs
 * `GET /api/program/{id}`: get a spefific program
 * `POST /api/program`: upload a new program. It does not analyze it.
+
+```
+{
+    url: "https://github.com/user/repoName.git",
+    compOpt: "maven/java", //Optional, defaults to maven
+    args: "..." //Optional
+}
+```
+
 * `DELETE /api/program/{id}`: delete a program
 
 # Result interface
@@ -39,4 +69,12 @@ creator has shared it with you.
 * `GET /api/result?programId={programId}`: get all the results from a program
 * `GET /api/result/{id}`: get a spefific result
 * `POST /api/result`: analyze a program an create a result
+
+```
+{
+    program: "programId",
+    queries: ["queryId1", "queryId2", ..., "queryIdn"]
+}
+```
+
 * `DELETE /api/result/{id}`: delete a result
